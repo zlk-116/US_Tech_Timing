@@ -1,46 +1,50 @@
-# 基于久期—凸性的美股科技股择时研究
+# US Technology Equity Timing with Duration and Convexity
 
-## 简介
-基于久期与凸性研究美股科技股的利率敏感度，并构建择时策略。使用 Python 完成回测，与股债组合基准及纳指100进行比较。
+## Overview
 
-## 研究背景
+Research on the interest-rate sensitivity of US technology equities using duration and convexity, with a timing strategy backtested in Python against an equity–bond portfolio benchmark and the Nasdaq-100.
 
-久期与凸性通常用于债券分析，也可以作为理解其他资产利率敏感度的框架。从折现定价的角度看，资产价值取决于未来回报及其兑现时间，也取决于贴现率。久期描述价格对利率变化的敏感程度，凸性则描述这种敏感程度如何变化。
+## Research Background
 
-科技股的价值往往更多依赖远期盈利，因此常被视为长久期资产。但“成长股”并不意味着利率敏感度始终不变：随着盈利兑现、近端现金流和增长预期变化，同样幅度的利率变动，对股价的影响也可能不同。
+Duration and convexity are commonly used in bond analysis, but also provide a framework for understanding interest-rate sensitivity across assets. In discounted valuation, asset value depends on future payoffs, their timing, and the discount rate. Duration describes price sensitivity to interest rates; convexity describes how that sensitivity changes.
 
-本研究由此出发，将久期与凸性框架延伸到美股科技股，考察其利率敏感度在不同阶段的变化，并进一步检验这一视角在择时与组合配置中的应用。
+Technology equities often depend more heavily on distant earnings and are therefore considered long-duration assets. However, a growth stock's interest-rate sensitivity can change: as earnings materialize, near-term cash flows evolve, and growth expectations shift, the same interest-rate move can have a different effect on its price.
 
-## 回测结果
-现有回测中，策略年化收益为 8.55%，组合基准为 6.65%；策略夏普为 0.721，高于基准的 0.607。相对纯纳指，策略年化收益略低，但波动和最大回撤明显较小。
+This research extends the duration–convexity framework to US technology equities, examines changes in interest-rate sensitivity across periods, and tests its application to market timing and portfolio allocation.
 
-相对组合基准，策略取得更高收益的同时，波动率和最大回撤也有所增加。
+## Backtest Results
 
-| 指标 | 策略 | 组合基准 | 纯纳指100 |
+The strategy delivers an annualized return of 8.55%, versus 6.65% for the portfolio benchmark, and a Sharpe ratio of 0.721 versus 0.607. Relative to the Nasdaq-100 alone, annualized returns are slightly lower, while volatility and maximum drawdown are substantially lower.
+
+Relative to the portfolio benchmark, higher returns come with higher volatility and maximum drawdown.
+
+| Metric | Strategy | Portfolio benchmark | Nasdaq-100 |
 |---|---|---|---|
-| 年化收益率 | 8.55% | 6.65% | 9.10% |
-| 年化波动率 | 10.48% | 9.31% | 19.36% |
-| 夏普比率 | 0.721 | 0.607 | 0.418 |
-| 卡玛比率 | 0.300 | 0.260 | 0.160 |
-| 最大回撤 | 28.56% | 25.57% | 56.78% |
+| Annualized return | 8.55% | 6.65% | 9.10% |
+| Annualized volatility | 10.48% | 9.31% | 19.36% |
+| Sharpe ratio | 0.721 | 0.607 | 0.418 |
+| Calmar ratio | 0.300 | 0.260 | 0.160 |
+| Maximum drawdown | 28.56% | 25.57% | 56.78% |
 
-样本：2006-01-01 至 2026-06-08。表中指标沿用原回测工作簿；最大回撤以损失幅度表示。
+Sample: 2006-01-01 to 2026-06-08. Metrics follow the original backtest workbook; maximum drawdown is expressed as a positive loss magnitude.
 
-![净值与回撤](assets/performance.png)
+![Portfolio value and drawdown](assets/performance.png)
 
-## 年度收益
-2026 年收益统计截至 6 月 8 日。
+## Annual Returns
 
-![年度收益](assets/annual.png)
+2026 returns are through June 8.
 
-## 项目内容
-- 久期—凸性框架下的科技股与利率关系研究。
-- 策略回测、组合基准及单一资产对照。
-- 日频净值、年度与月度表现、回撤及风险调整收益统计。
-- 研究报告、Python 程序与可更新的结果工作簿。
+![Annual returns](assets/annual.png)
 
-[绩效及年度收益明细](docs/结果与检验.md)
+## Project Contents
 
-## 公开范围
+- Technology equities and interest rates under a duration–convexity framework.
+- Strategy backtests, portfolio benchmarks, and single-asset comparisons.
+- Daily portfolio values, annual and monthly performance, drawdowns, and risk-adjusted returns.
+- Research reports, Python programs, and updatable results workbooks.
 
-仅展示研究主题、历史结果图片与汇总统计。源码、信号公式、策略参数、调仓规则和原始数据文件不在本仓库中发布。
+[Performance and annual return details](docs/results.md)
+
+## Public Materials
+
+This repository presents research topics, historical results charts, and summary statistics. Source code, signal formulas, strategy parameters, rebalancing rules, and raw data files are not published here.

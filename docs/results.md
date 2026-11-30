@@ -1,16 +1,16 @@
-# 科技股择时：结果附录
+# Technology Equity Timing: Results Appendix
 
-| 指标 | 策略 | 组合基准 | 纯纳指100 |
+| Metric | Strategy | Portfolio benchmark | Nasdaq-100 |
 |---|---|---|---|
-| 年化收益率 | 8.55% | 6.65% | 9.10% |
-| 年化波动率 | 10.48% | 9.31% | 19.36% |
-| 夏普比率 | 0.721 | 0.607 | 0.418 |
-| 卡玛比率 | 0.300 | 0.260 | 0.160 |
-| 最大回撤 | 28.56% | 25.57% | 56.78% |
+| Annualized return | 8.55% | 6.65% | 9.10% |
+| Annualized volatility | 10.48% | 9.31% | 19.36% |
+| Sharpe ratio | 0.721 | 0.607 | 0.418 |
+| Calmar ratio | 0.300 | 0.260 | 0.160 |
+| Maximum drawdown | 28.56% | 25.57% | 56.78% |
 
-## 年度结果
+## Annual Results
 
-| 年度 | 策略 | 组合基准 | 纯纳指 |
+| Year | Strategy | Portfolio benchmark | Nasdaq-100 |
 |---|---|---|---|
 | 2006 | 9.80% | 7.62% | 13.62% |
 | 2007 | 10.94% | 7.18% | 3.53% |
@@ -34,4 +34,4 @@
 | 2025 | 11.42% | 12.69% | 16.39% |
 | 2026 | 2.01% | 3.43% | 8.18% |
 
-年度收益由已保存净值按年末变化计算；首年相对样本首日计算，末年为部分年度。
+Annual returns are calculated from saved portfolio values using year-end changes. The first year is measured from the first sample date; the final year is partial.
